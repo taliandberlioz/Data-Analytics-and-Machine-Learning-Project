@@ -1,0 +1,11 @@
+variable,description,unit,source
+iso3,"ISO 3166-1 alpha-3 code, uppercase (Kosovo = XKX)",-,all
+country_name,Country or area name,-,UN WPP via OWID
+year,"Calendar year, 2010-2020",year,all
+preterm_pct,"Preterm births (<37 weeks) as % of live births, point estimate",% of live births,preterm_rates.csv (est)
+preterm_pct_lower,Lower uncertainty bound of preterm_pct,% of live births,preterm_rates.csv (estL)
+preterm_pct_upper,Upper uncertainty bound of preterm_pct,% of live births,preterm_rates.csv (estU)
+preterm_modelled,"1 = modelled with no national input data, 0 = based on country data",flag,preterm_rates.csv (predicted)
+stillbirth_per1000,"Stillbirths per 1,000 total births","per 1,000 total births",stillbirth_rate.csv
+has_both_outcomes,True if both outcomes are present for that country-year,flag,derived
+live_births,Number of live births in the year (births_clean.csv),count,UN WPP 2024 via OWID
