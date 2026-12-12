@@ -1,0 +1,19 @@
+Target,Feature_Set,Model,R2,RMSE,MAE
+preterm_pct,1. Climate Only,Linear Regression,0.0031,1.7123,1.2363
+preterm_pct,1. Climate Only,Decision Tree,-0.1813,1.8709,1.3712
+preterm_pct,1. Climate Only,Random Forest (Ensemble),-0.0757,1.7985,1.3175
+preterm_pct,2. Socioeconomic Only,Linear Regression,-0.0112,1.75,1.2566
+preterm_pct,2. Socioeconomic Only,Decision Tree,-0.5314,2.0949,1.4953
+preterm_pct,2. Socioeconomic Only,Random Forest (Ensemble),-0.0944,1.7829,1.2971
+preterm_pct,3. Combined (Climate + Socio),Linear Regression,-0.0507,1.7748,1.2743
+preterm_pct,3. Combined (Climate + Socio),Decision Tree,-0.2911,1.9073,1.3543
+preterm_pct,3. Combined (Climate + Socio),Random Forest (Ensemble),-0.0147,1.7137,1.244
+stillbirth_per1000,1. Climate Only,Linear Regression,0.62,4.8807,3.8535
+stillbirth_per1000,1. Climate Only,Decision Tree,0.6385,4.7603,3.2991
+stillbirth_per1000,1. Climate Only,Random Forest (Ensemble),0.6655,4.5878,3.1541
+stillbirth_per1000,2. Socioeconomic Only,Linear Regression,0.8498,3.0739,2.2359
+stillbirth_per1000,2. Socioeconomic Only,Decision Tree,0.7103,4.2303,2.8594
+stillbirth_per1000,2. Socioeconomic Only,Random Forest (Ensemble),0.784,3.6348,2.447
+stillbirth_per1000,3. Combined (Climate + Socio),Linear Regression,0.8427,3.1426,2.3092
+stillbirth_per1000,3. Combined (Climate + Socio),Decision Tree,0.7081,4.2048,2.9123
+stillbirth_per1000,3. Combined (Climate + Socio),Random Forest (Ensemble),0.7873,3.6031,2.4433
