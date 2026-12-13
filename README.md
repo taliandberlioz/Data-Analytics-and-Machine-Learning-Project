@@ -31,21 +31,19 @@ ClimateHer/
 │   ├── raw/                       # source files as downloaded
 │   └── clean/                     # outputs of the cleaning notebooks
 ├── notebooks/
-│   ├── 01_cleaning/
-│   │   ├── Reproductive_Health_Cleaning.ipynb
-│   │   ├── climate_cleaning.ipynb
-│   │   └── socioeconomic_data_cleaning.ipynb
-│   ├── 02_integration/
-│   │   └── creating_master.ipynb
-│   ├── 03_analysis/
-│   │   ├── climate_health_eda.ipynb
-│   │   └── Reproductive_Health_Analysis.ipynb
-│   └── 04_machine_learning/
-│       ├── initial_ML_regressions.ipynb
-│       ├── continued_ML_regressions.ipynb
-│       └── predictions.ipynb
-├── figures/
-└── results/
+   ├── 01_cleaning/
+   │   ├── Reproductive_Health_Cleaning.ipynb
+   │   ├── climate_cleaning.ipynb
+   │   └── socioeconomic_data_cleaning.ipynb
+   ├── 02_integration/
+   │   └── creating_master.ipynb
+   ├── 03_analysis/
+   │   ├── climate_health_eda.ipynb
+   │   └── Reproductive_Health_Analysis.ipynb
+   └── 04_machine_learning/
+       ├── initial_ML_regressions.ipynb
+       ├── continued_ML_regressions.ipynb
+       └── predictions.ipynb
 ```
 
 ## Pipeline
@@ -68,8 +66,8 @@ Run the notebooks in this order. Each step needs the outputs of the step before 
 | 1c | `socioeconomic_data_cleaning.ipynb` | World Bank API (`wbgapi`) | `raw_socioeconomics.csv`, `socioeconomic.csv` |
 | 2 | `creating_master.ipynb` | outputs of 1a–1c | `master_dataset.csv` (2,200 rows × 32 columns) |
 | 3a | `climate_health_eda.ipynb` | `climate.csv`, `repro_health_clean.csv` | `climate_health_priority.csv` |
-| 3b | `Reproductive_Health_Analysis.ipynb` | `master_dataset.csv` | `results/*.csv`, `figures/*.png` |
-| 4a | `initial_ML_regressions.ipynb` | `master_dataset.csv` | `model_performance_results.csv`, `merged_dataset_with_predictions.csv`, `ml_deliverable_charts.png` |
+| 3b | `Reproductive_Health_Analysis.ipynb` | `master_dataset.csv` | figures (in notebook) |
+| 4a | `initial_ML_regressions.ipynb` | `master_dataset.csv` | `model_performance_results.csv`, `merged_dataset_with_predictions.csv`, figures (in notebook) |
 | 4b | `continued_ML_regressions.ipynb` | `master_dataset.csv` | figures (in notebook) |
 | 4c | `predictions.ipynb` | `master_dataset.csv` | `predictions_2030.csv` |
 
