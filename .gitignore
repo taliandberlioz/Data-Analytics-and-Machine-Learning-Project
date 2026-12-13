@@ -4,3 +4,7 @@ __pycache__/
 *.pyc
 .DS_Store
 .streamlit/secrets.toml
+
+# Environment variables and credentials
+.env
+.env.*
