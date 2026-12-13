@@ -51,7 +51,7 @@ ClimateHer/
 Run the notebooks in this order. Each step needs the outputs of the step before it.
 
 ```
- Reproductive_Health_Cleaning ──► repro_health_clean.csv, births_clean.csv ─┐
+ Reproductive_Health_Cleaning ──► repro_health_clean.csv, births_clean.csv  ─┐
  climate_cleaning ──────────────► climate.csv ───────────────────────────────┼──► creating_master ──► master_dataset.csv
  socioeconomic_data_cleaning ───► socioeconomic.csv ─────────────────────────┘            │
                                                                                           ▼
