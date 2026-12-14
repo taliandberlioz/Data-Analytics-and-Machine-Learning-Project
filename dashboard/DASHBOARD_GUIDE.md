@@ -6,6 +6,20 @@ This guide explains how to explore the dashboard and interpret its results. The 
 
 For installation and repository details, see [README.md](README.md).
 
+## Accessing ClimateHer
+
+ClimateHer is hosted on Streamlit Community Cloud and can be accessed directly through a web browser.
+
+**Open the dashboard:** [ClimateHer](https://climateher-ixvd7th2dhdqkrlbqf.streamlit.app)
+
+No software installation or programming experience is required. Users can explore all seven dashboard sections, interact with maps and charts, compare countries, apply filters and download selected data.
+
+We recommend starting with the Start Here page, which introduces our study and explains the main indicators.
+
+If the application has gone to sleep due to inactivity, follow the on-screen instructions to wake it up.
+
+For users who wish to run the dashboard independently, installation instructions are available in the [README](README.md).
+
 ## 1. Find your way around
 
 The dashboard opens on **Start Here** for a new session. Use the navigation in the sidebar or the buttons on the introductory page to move between sections. Every analytical page includes an explanation of its purpose, a suggested example and definitions of its indicators. Expand the explanatory sections for additional context.

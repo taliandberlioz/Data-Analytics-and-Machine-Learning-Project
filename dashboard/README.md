@@ -18,6 +18,18 @@ The project combines exploratory data analysis, statistical regression and machi
 - How well do climate and socioeconomic indicators predict pregnancy outcomes in countries held out of model training?
 - Where do relatively high warming, adverse pregnancy outcomes and limited adaptation readiness overlap?
 
+## Live Dashboard
+
+ClimateHer is hosted on Streamlit Community Cloud and is freely accessible through a web browser.
+
+**Access the dashboard:** [ClimateHer](https://climateher-ixvd7th2dhdqkrlbqf.streamlit.app)
+
+The online version allows users to explore our findings, interact with maps and charts, compare countries, apply filters and download selected data without installing any software.
+
+If the application has gone to sleep due to inactivity, follow the on-screen instructions to wake it up.
+
+The installation instructions below are intended for users who wish to run the application locally or reproduce our work independently.
+
 ## Getting started
 
 You will need Python 3, pip and a copy of the repository. The dashboard uses Streamlit, pandas, NumPy, Plotly and SciPy; the project requirements also include statsmodels and scikit-learn for the statistical and machine learning work.
