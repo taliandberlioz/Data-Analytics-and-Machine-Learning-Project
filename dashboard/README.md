@@ -1,4 +1,4 @@
-# Climate & Reproductive Health Dashboard
+# ClimateHer — Climate & Reproductive Health Dashboard
 
 Data Analytics and Machine Learning Project | 2010–2020
 
