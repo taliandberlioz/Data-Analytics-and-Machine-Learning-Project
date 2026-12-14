@@ -1,6 +1,6 @@
 # Dashboard Guide
 
-Climate & Reproductive Health Dashboard | Study period: 2010–2020
+ClimateHer — Climate & Reproductive Health Dashboard | Study period: 2010–2020
 
 This guide explains how to explore the dashboard and interpret its results. The application brings together country-level reproductive health, climate and socioeconomic data so that users can investigate patterns without needing to read the analysis notebooks.
 

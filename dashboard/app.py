@@ -1,4 +1,4 @@
-"""Climate & Reproductive Health Dashboard — guided exploration and research findings."""
+"""ClimateHer — guided exploration and research findings."""
 from pathlib import Path
 import math
 
@@ -9,7 +9,7 @@ from scipy.stats import linregress
 import plotly.graph_objects as go
 import streamlit as st
 
-st.set_page_config(page_title="Climate & Reproductive Health Dashboard",
+st.set_page_config(page_title="ClimateHer",
                    page_icon="🌍", layout="wide")
 BASE_DIR = Path(__file__).resolve().parent
 PROJECT_DIR = BASE_DIR.parent
@@ -1090,7 +1090,8 @@ def main():
     # Full section descriptions remain in the landing page cards and page introductions.
     st.sidebar.divider()
     st.markdown('<div class="study-kicker">Global public health research · 2010–2020</div>', unsafe_allow_html=True)
-    st.title("Climate & Reproductive Health Dashboard")
+    st.title("ClimateHer")
+    st.subheader("Climate & Reproductive Health Dashboard")
     st.caption("Country-level climate, pregnancy outcomes and socioeconomic conditions · 2010–2020")
     if page == "Start Here":
         start_here(data)
